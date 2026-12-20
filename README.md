@@ -94,4 +94,4 @@ node tests/showcase.mjs
 
 物理磁盘故障、完整文件系统耗尽、大幅时钟跳变和持续磁盘阻塞仍需目标环境验收。事件链用于一致性检查，不提供第三方真实性证明。
 
-[设计取舍](docs/DESIGN.md) · [诊断策略](docs/adr/006-executable-reliability-and-diagnostics.md) · [MIT](LICENSE)
+[设计取舍](docs/DESIGN.md) · [诊断策略](docs/adr/006-executable-reliability-and-diagnostics.md) · [MITNC-1.0](LICENSE)

@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "description": "A local, observable task engine for testing retries, idempotency and process-crash recovery.",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "engines": {
     "node": ">=24.15.0 <25"
   },
